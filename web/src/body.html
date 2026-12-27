@@ -1,0 +1,19 @@
+<div id="app">
+<header>
+<h1>Lengkung</h1>
+<button class="ib" id="undo" aria-label="Urungkan"></button>
+<button class="ib" id="redo" aria-label="Ulangi"></button>
+<span class="sp"></span>
+<button class="ib" id="proj" aria-label="Proyek"></button>
+<button class="ib primary" id="export"></button>
+</header>
+<nav aria-label="Tambah">
+<button data-act="text"></button><button data-act="photo"></button><button data-act="sticker"></button><button data-act="canvas"></button><button data-act="tpl"></button><button data-act="layers"></button>
+</nav>
+<main id="stage"><canvas id="cv" aria-label="Kanvas desain"></canvas><div id="hint" hidden></div>
+<div id="zoom"><button class="ib" id="zout" aria-label="Perkecil tampilan">−</button><span id="zval">100%</span><button class="ib" id="zin" aria-label="Perbesar tampilan">+</button><button class="ib" id="zfit">Pas</button></div></main>
+<aside><div class="tabs" role="tablist"></div><div id="panel"></div></aside>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="fPhoto" accept="image/*" hidden><input type="file" id="fSticker" accept="image/*" hidden><input type="file" id="fFont" accept=".ttf,.otf,.woff,.woff2,font/*" multiple hidden><input type="file" id="fProj" accept=".json,application/json" hidden>
